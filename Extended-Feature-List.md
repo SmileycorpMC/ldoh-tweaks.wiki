@@ -6,7 +6,11 @@
 
 -Players can join TF2 teams by right clicking an npc with an empty hand or killing a member of the other team.
 
+-Players can gift TF2 Characters Ammo by thowing it at them.
+
 -Custom spawn mechanics to try and spawn players in a standard wasteland.
+
+-Custom spawn structure to make starting out a little bit easier.
 
 -Large Hordes of Zombies Spawn as part of worldgen.
 
